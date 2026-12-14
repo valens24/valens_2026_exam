@@ -1,0 +1,21 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: valens-bmi
+  namespace: valens-exam
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: valens-bmi
+  template:
+    metadata:
+      labels:
+        app: valens-bmi
+    spec:
+      containers:
+        - name: valens-2026-exam-gwwjm
+          image: usengimana/valens_2026_exam:v1
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 2000
