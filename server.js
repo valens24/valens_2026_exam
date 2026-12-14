@@ -39,6 +39,7 @@ app.post("/",function(req,res){
 
 
 // -----------------LISTEN------------------------
-app.listen(process.env.PORT || 3000,function(){
-    console.log("Listening at port 3000");
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, function(){
+    console.log(`Listening at port ${PORT}`);
 })
